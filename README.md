@@ -33,12 +33,12 @@ An assistant that helps service desk agents find how similar problems were solve
 
 | Item | Details |
 |---|---|
-| Project | 15: AI-Powered Incident Resolution Assistant |
+| Project |  AI-Powered Incident Resolution Assistant |
 | Category | Integration |
 | Level | Advanced |
 | Platform | ServiceNow Personal Developer Instance (PDI) |
-| Author | YOUR NAME |
-| ServiceNow release | YOUR RELEASE |
+| Author | SAITEJA |
+| ServiceNow release | GERMANY |
 | Repository | `servicenow-project-15-incident-resolution-assistant` |
 
 ## Business problem
@@ -432,6 +432,3 @@ These tasks can also be created as GitHub Issues.
 
 Start only after all MVP tests pass. Add one improvement that addresses a limitation below.
 
-## Disclaimer
-
-This is an academic learning project built from course starter material in a ServiceNow PDI. It is not a production or client deployment. ServiceNow is a trademark of ServiceNow, Inc.
