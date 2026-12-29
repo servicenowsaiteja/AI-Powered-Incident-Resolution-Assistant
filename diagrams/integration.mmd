@@ -1,0 +1,9 @@
+sequenceDiagram
+  participant A as Agent
+  participant S as ServiceNow
+  participant L as LLM API (advanced)
+  A->>S: Suggest resolution
+  S->>S: Retrieve and mask
+  S->>L: Masked prompt
+  L-->>S: Draft
+  S-->>A: Draft for review

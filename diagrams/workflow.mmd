@@ -1,0 +1,12 @@
+flowchart TD
+  S0["Agent clicks Suggest"]
+  S1["Fetch similar resolved incidents"]
+  S2["Fetch articles"]
+  S3["Optional LLM draft"]
+  S4["Agent reviews"]
+  S5["Agent applies"]
+  S0 --> S1
+  S1 --> S2
+  S2 --> S3
+  S3 --> S4
+  S4 --> S5
